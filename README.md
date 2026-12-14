@@ -1,6 +1,6 @@
 # MineChime
 
-Un petit mod Fabric pour Minecraft 26.3, côté client uniquement. Une cloche sonne à heures fixes pour rappeler qu'il est temps de remonter de la mine, et une commande lance des minuteurs.
+Un petit mod Fabric pour Minecraft 26.4, côté client uniquement. Une cloche sonne à heures fixes pour rappeler qu'il est temps de remonter de la mine, et une commande lance des minuteurs.
 
 L'heure suit le cycle de 20 minutes du jeu, lu comme une horloge de 00:00 à 19:59 (minutes et secondes réelles depuis le début de la journée). La cloche sonne 9 coups à 09:00 et 10 coups à 10:00. Les heures se règlent dans `CHIME_HOURS`, dans `MineChimeClient.java`.
 
