@@ -1,0 +1,44 @@
+name: Signaler un bug / Bug report
+description: La cloche ou un minuteur ne fait pas ce qu'il devrait / The bell or a timer doesn't behave as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Que s'est-il passé ? / What happened?
+      description: Ce que vous avez vu (ou entendu), et ce que vous attendiez. / What you saw (or heard), and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Comment le reproduire / How to reproduce
+      description: L'heure du jeu, la commande tapée, ce que vous avez fait. / The game time, the command you typed, what you did.
+      placeholder: |
+        1. /timer 5m
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: MineChime, Minecraft, Fabric Loader, Fabric API
+      placeholder: MineChime 1.0.1, Minecraft 26.4, Fabric Loader 0.20.1, Fabric API 0.169.4+26.4
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Où ? / Where?
+      options:
+        - Solo / Singleplayer
+        - Serveur / Server
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Journal / Log
+      description: Une erreur de logs/latest.log ou un rapport de plantage, s'il y en a. / Any error from logs/latest.log or a crash report.
+      render: text

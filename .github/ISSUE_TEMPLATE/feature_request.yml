@@ -1,0 +1,16 @@
+name: Proposer une idée / Feature request
+description: Une autre heure de cloche, une option de minuteur... / Another chime hour, a timer option...
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: L'idée / The idea
+      description: Ce que le mod devrait faire, et pourquoi. / What the mod should do, and why.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Détails / Details
+      description: Comment ça marcherait en jeu : commande, son, cas particuliers. / How it would work in game: command, sound, edge cases.

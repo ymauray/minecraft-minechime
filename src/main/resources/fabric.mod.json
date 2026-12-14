@@ -5,6 +5,11 @@
 	"name": "MineChime",
 	"description": "Une cloche sonne à 09:00 et 10:00 sur l'horloge de 20 minutes, et la commande /timer lance des minuteurs.",
 	"authors": ["Yannick"],
+	"contact": {
+		"homepage": "https://github.com/ymauray/minecraft-minechime",
+		"sources": "https://github.com/ymauray/minecraft-minechime",
+		"issues": "https://github.com/ymauray/minecraft-minechime/issues"
+	},
 	"license": "CC0-1.0",
 	"icon": "assets/minechime/icon.png",
 	"environment": "client",
